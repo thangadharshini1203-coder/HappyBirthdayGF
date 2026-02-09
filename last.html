@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Memories</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      font-family: 'Quicksand', sans-serif;
+      background: linear-gradient(135deg,#e6d9ff,#f3e7ff,#e6d9ff);
+      background-size: 400% 400%;
+      animation: bgMove 12s ease infinite;
+      color: #444;
+    }
+
+    @keyframes bgMove {
+      0% {background-position:0% 50%;}
+      50% {background-position:100% 50%;}
+      100% {background-position:0% 50%;}
+    }
+
+    .welcome {
+      text-align: center;
+      padding: 4rem 1rem;
+    }
+
+    .welcome h1 {
+      font-family: 'Dancing Script', cursive;
+      font-size: 3.5rem;
+      color: #9b5de5;
+      margin-bottom: 1rem;
+    }
+
+    .welcome p {
+      max-width: 600px;
+      margin: auto;
+      font-size: 1.1rem;
+      line-height: 1.6;
+    }
+
+    .memory-container {
+      max-width: 1200px;
+      margin: auto;
+      padding: 2rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+      gap: 2rem;
+    }
+
+    .memory-card {
+      background: rgba(255,255,255,0.9);
+      border-radius: 18px;
+      padding: 1.2rem;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+      transition: 0.4s ease;
+    }
+
+    .memory-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+    }
+
+    /* FIXED IMAGE LOGIC */
+    .memory-img {
+      width: 100%;
+      height: auto;                 /* allow natural height */
+      max-height: 360px;            /* prevents huge images */
+      object-fit: contain;          /* NO CROPPING */
+      border-radius: 14px;
+      margin-bottom: 0.8rem;
+      display: block;
+      image-orientation: from-image;/* keeps image straight */
+      background: #f3e7ff;
+    }
+
+    .memory-date {
+      font-family: 'Dancing Script', cursive;
+      font-size: 1.4rem;
+      color: #9b5de5;
+      margin-bottom: 0.4rem;
+    }
+
+    .memory-caption {
+      font-size: 1rem;
+      line-height: 1.5;
+      color: #666;
+    }
+
+    .final-message {
+      text-align: center;
+      padding: 4rem 1.5rem;
+      background: rgba(255,255,255,0.35);
+      backdrop-filter: blur(10px);
+      margin-top: 3rem;
+    }
+
+    .final-message h2 {
+      font-family: 'Dancing Script', cursive;
+      font-size: 3rem;
+      color: #9b5de5;
+      margin-bottom: 1.5rem;
+    }
+
+    .final-message p {
+      max-width: 750px;
+      margin: 0 auto 1.5rem;
+      font-size: 1.1rem;
+      line-height: 1.8;
+    }
+
+    @media (max-width:768px) {
+      .welcome h1 {font-size:2.8rem;}
+      .final-message h2 {font-size:2.4rem;}
+    }
+  </style>
+</head>
+
+<body>
+
+  <section class="welcome">
+    <h1>Our Memories</h1>
+    <p>Some moments don’t fade. They stay — quietly, honestly, permanently.</p>
+  </section>
+
+  <div class="memory-container">
+
+    <div class="memory-card">
+      <img src="./d1.jpeg" class="memory-img">
+      <div class="memory-date">Ras Kutty</div>
+      <div class="memory-caption">You were my best chapter.</div>
+    </div>
+
+    <div class="memory-card">
+      <img src="./d2.jpeg" class="memory-img">
+      <div class="memory-date">Lucky one</div>
+      <div class="memory-caption">Second meet. Still felt right.</div>
+    </div>
+
+    <div class="memory-card">
+      <img src="./d3.jpeg" class="memory-img">
+      <div class="memory-date">RAVE</div>
+      <div class="memory-caption">Some memories stay.</div>
+    </div>
+
+    <div class="memory-card">
+      <img src="./d4.jpeg" class="memory-img">
+      <div class="memory-date">Ras</div>
+      <div class="memory-caption">Quiet moments. Loud feelings.</div>
+    </div>
+
+    <div class="memory-card">
+      <img src="./d5.jpeg" class="memory-img">
+      <div class="memory-date">Best one</div>
+      <div class="memory-caption">Still missing you.</div>
+    </div>
+
+    <div class="memory-card">
+      <img src="./d6.jpeg" class="memory-img">
+      <div class="memory-date">Love u</div>
+      <div class="memory-caption">Not forgotten.</div>
+    </div>
+
+    <div class="memory-card">
+      <img src="./d7.jpeg" class="memory-img">
+      <div class="memory-date">Paa</div>
+      <div class="memory-caption">Once mattered. Always will.</div>
+    </div>
+
+  </div>
+  <section class="final-message">
+    <h2>For What It Was</h2>
+    <p>
+      Three years passed with nothing but your memories, and I don’t know why I still struggle with them 🫂🦋💜. 
+      February 9, 2:00 PM ⏰ — the first moment I felt genuinely happy, because I found you and sent that request 💋. 
+      The return came at 2 sharp, your message followed at 5 in the evening, and I still remember how unreal that felt 🦋💜. 
+      February 12, your birthday 🎂 — I searched for you that day but couldn’t meet you then,
+       yet I promised myself I would talk to you properly one day, and I did, I found you 🤍💜. 
+      Then I lost you. Seven months was all it took ⏳. August 31, you left. Before that, you said you wouldn’t, and 
+      it still ended — that’s fine 💔🫂. After that came the silence, problems, weight, waiting. 
+      I believed we would still end up together 💜🦋. We didn’t. The next year, I wished you as a third person, and that hurt 
+      more than I expected 💔, it felt heavy saying those words 🫂. Years passed 🍃, I learned to live with the memories 
+      instead of fighting them, and now it’s 2026 📆💜. I don’t know what gift makes sense anymore 🎁, 
+      the one you love is close to you now, and giving you something felt wrong, so I didn’t. 
+      Instead, I made this 💻🦋 — a place for what remained unsaid, a place for the memories that stayed 💜. 
+      Happy Birthday, Rave 🎉💜💋. I’m sorry to say this, I loved you 💜, more than my limits allowed 🫂.
+       I’ll be strong enough to live with these memories 💪🦋, because love doesn’t change by years; six years or seven months,
+        the meaning stays the same 💜. I miss you 🫂🦋💜.
+
+    </p>
+    <p>
+      Happy Birthday, Paa.
+    </p>
+    <p>@ Developed by Radhii</p>
+  </section>
+
+
+</body>
+</html>
